@@ -1,0 +1,17 @@
+
+kind: URISchemes
+apiVersion: "api.ibm.com/v1"
+metadata:
+  name: schemes1
+  version: "22.0"
+  namespace: webmProject
+  tags: []
+  labels:
+    gatewayTypes:
+      - webMethods
+spec: 
+  uriSchemes:
+    - https
+    - http
+
+    
